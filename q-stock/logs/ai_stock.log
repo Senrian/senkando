@@ -1,0 +1,166 @@
+2025-09-13 22:03:07 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 22:03:08 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 22:03:08 | INFO     | ai_stock.gui.main_window:__init__:72 - 主窗口初始化完成
+2025-09-13 22:03:08 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 22:03:08 | ERROR    | ai_stock.data.providers:connect:175 - AkShare连接失败: No module named 'akshare'
+2025-09-13 22:03:08 | WARNING  | ai_stock.data.providers:create_multi_provider:547 - 数据提供器 akshare 连接失败
+2025-09-13 22:03:08 | ERROR    | ai_stock.data.providers:connect:321 - Yahoo Finance连接失败: No module named 'yfinance'
+2025-09-13 22:03:08 | WARNING  | ai_stock.data.providers:create_multi_provider:547 - 数据提供器 yfinance 连接失败
+2025-09-13 22:03:08 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 22:03:08 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 22:03:08 | INFO     | ai_stock.gui.main_window:async_init_engine:434 - 引擎初始化成功
+2025-09-13 22:03:21 | ERROR    | ai_stock.data.providers:get_historical_data:571 - 所有数据源都无法获取 300688 的历史数据
+2025-09-13 22:03:21 | WARNING  | ai_stock.core.engine:load_historical_data:136 - 未获取到 300688 的历史数据
+2025-09-13 22:03:27 | ERROR    | ai_stock.data.providers:get_historical_data:571 - 所有数据源都无法获取 300601 的历史数据
+2025-09-13 22:03:27 | WARNING  | ai_stock.core.engine:load_historical_data:136 - 未获取到 300601 的历史数据
+2025-09-13 22:03:57 | ERROR    | ai_stock.data.providers:get_historical_data:571 - 所有数据源都无法获取 600100 的历史数据
+2025-09-13 22:03:57 | WARNING  | ai_stock.core.engine:load_historical_data:136 - 未获取到 600100 的历史数据
+2025-09-13 22:05:48 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 22:05:48 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 22:05:48 | INFO     | ai_stock.gui.main_window:__init__:72 - 主窗口初始化完成
+2025-09-13 22:05:48 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 22:05:51 | INFO     | ai_stock.data.providers:connect:172 - AkShare连接成功
+2025-09-13 22:05:52 | INFO     | ai_stock.data.providers:connect:318 - Yahoo Finance连接成功
+2025-09-13 22:05:52 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 22:05:52 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 22:05:52 | INFO     | ai_stock.gui.main_window:async_init_engine:434 - 引擎初始化成功
+2025-09-13 22:05:58 | INFO     | ai_stock.data.providers:get_historical_data:565 - 从 AkShare 获取到 300601 的历史数据
+2025-09-13 22:05:58 | INFO     | ai_stock.core.engine:load_historical_data:159 - 成功加载 300601 历史数据，共 252 条记录
+2025-09-13 22:23:39 | INFO     | ai_stock.data.providers:disconnect:181 - AkShare连接已断开
+2025-09-13 22:23:39 | INFO     | ai_stock.data.providers:disconnect:327 - Yahoo Finance连接已断开
+2025-09-13 22:23:39 | INFO     | ai_stock.core.event_bus:stop_async_processing:175 - 停止异步事件处理
+2025-09-13 22:23:39 | INFO     | ai_stock.core.event_bus:shutdown:207 - 事件总线已关闭
+2025-09-13 22:23:39 | INFO     | ai_stock.core.engine:shutdown:111 - 交易引擎已关闭
+2025-09-13 22:23:39 | INFO     | ai_stock.gui.main_window:closeEvent:766 - 主窗口已关闭
+2025-09-13 22:23:54 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 22:23:54 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 22:23:55 | INFO     | ai_stock.gui.main_window:__init__:73 - 主窗口初始化完成
+2025-09-13 22:23:55 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 22:23:57 | INFO     | ai_stock.data.providers:connect:172 - AkShare连接成功
+2025-09-13 22:23:58 | INFO     | ai_stock.data.providers:connect:318 - Yahoo Finance连接成功
+2025-09-13 22:23:58 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 22:23:58 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 22:23:58 | INFO     | ai_stock.gui.main_window:async_init_engine:435 - 引擎初始化成功
+2025-09-13 22:23:59 | INFO     | ai_stock.data.providers:get_historical_data:565 - 从 AkShare 获取到 000001.SZ 的历史数据
+2025-09-13 22:23:59 | INFO     | ai_stock.core.engine:load_historical_data:159 - 成功加载 000001.SZ 历史数据，共 252 条记录
+2025-09-13 22:24:06 | INFO     | ai_stock.data.providers:get_historical_data:565 - 从 AkShare 获取到 000001.SZ 的历史数据
+2025-09-13 22:24:06 | INFO     | ai_stock.core.engine:load_historical_data:159 - 成功加载 000001.SZ 历史数据，共 200 条记录
+2025-09-13 22:26:19 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 22:26:19 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 22:26:19 | INFO     | ai_stock.gui.main_window:__init__:73 - 主窗口初始化完成
+2025-09-13 22:26:19 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 22:26:20 | INFO     | ai_stock.data.providers:connect:172 - AkShare连接成功
+2025-09-13 22:26:20 | INFO     | ai_stock.data.providers:connect:318 - Yahoo Finance连接成功
+2025-09-13 22:26:20 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 22:26:20 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 22:26:20 | INFO     | ai_stock.gui.main_window:async_init_engine:435 - 引擎初始化成功
+2025-09-13 22:26:22 | INFO     | ai_stock.data.providers:get_historical_data:565 - 从 AkShare 获取到 000001.SZ 的历史数据
+2025-09-13 22:26:22 | INFO     | ai_stock.core.engine:load_historical_data:159 - 成功加载 000001.SZ 历史数据，共 252 条记录
+2025-09-13 22:27:17 | INFO     | ai_stock.data.providers:get_historical_data:565 - 从 AkShare 获取到 603200 的历史数据
+2025-09-13 22:27:17 | INFO     | ai_stock.core.engine:load_historical_data:159 - 成功加载 603200 历史数据，共 252 条记录
+2025-09-13 23:06:38 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 23:06:38 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 23:06:39 | INFO     | ai_stock.gui.main_window:__init__:84 - 主窗口初始化完成
+2025-09-13 23:06:39 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 23:06:43 | INFO     | ai_stock.data.providers:connect:172 - AkShare连接成功
+2025-09-13 23:06:44 | INFO     | ai_stock.data.providers:connect:318 - Yahoo Finance连接成功
+2025-09-13 23:06:44 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 23:06:44 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 23:06:44 | INFO     | ai_stock.gui.main_window:async_init_engine:580 - 引擎初始化成功
+2025-09-13 23:06:48 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:72 - 从东方财富获取到 100 只股票
+2025-09-13 23:06:48 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:252 - 获取到 96 只有效股票数据
+2025-09-13 23:06:56 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:72 - 从东方财富获取到 100 只股票
+2025-09-13 23:06:56 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:252 - 获取到 96 只有效股票数据
+2025-09-13 23:06:57 | INFO     | ai_stock.data.hot_stocks:save_hot_stocks_to_csv:299 - 热门股票数据已保存到: data/hot_stocks_20250913_230657.csv
+2025-09-13 23:07:00 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:72 - 从东方财富获取到 100 只股票
+2025-09-13 23:07:00 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:252 - 获取到 96 只有效股票数据
+2025-09-13 23:07:03 | INFO     | ai_stock.data.hot_stocks:save_hot_stocks_to_csv:299 - 热门股票数据已保存到: data/hot_stocks_20250913_230703.csv
+2025-09-13 23:07:07 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:72 - 从东方财富获取到 100 只股票
+2025-09-13 23:07:07 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:252 - 获取到 96 只有效股票数据
+2025-09-13 23:07:32 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:72 - 从东方财富获取到 100 只股票
+2025-09-13 23:07:32 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:252 - 获取到 96 只有效股票数据
+2025-09-13 23:07:42 | INFO     | ai_stock.data.providers:get_historical_data:565 - 从 AkShare 获取到 300475 的历史数据
+2025-09-13 23:07:42 | INFO     | ai_stock.core.engine:load_historical_data:159 - 成功加载 300475 历史数据，共 252 条记录
+2025-09-13 23:08:02 | INFO     | ai_stock.data.providers:disconnect:181 - AkShare连接已断开
+2025-09-13 23:08:02 | INFO     | ai_stock.data.providers:disconnect:327 - Yahoo Finance连接已断开
+2025-09-13 23:08:02 | INFO     | ai_stock.core.event_bus:stop_async_processing:175 - 停止异步事件处理
+2025-09-13 23:08:02 | INFO     | ai_stock.core.event_bus:shutdown:207 - 事件总线已关闭
+2025-09-13 23:08:02 | INFO     | ai_stock.core.engine:shutdown:111 - 交易引擎已关闭
+2025-09-13 23:08:02 | INFO     | ai_stock.gui.main_window:closeEvent:1169 - 主窗口已关闭
+2025-09-13 23:08:03 | INFO     | ai_stock.data.providers:disconnect:181 - AkShare连接已断开
+2025-09-13 23:08:03 | INFO     | ai_stock.data.providers:disconnect:327 - Yahoo Finance连接已断开
+2025-09-13 23:08:03 | INFO     | ai_stock.core.event_bus:stop_async_processing:175 - 停止异步事件处理
+2025-09-13 23:08:03 | INFO     | ai_stock.core.event_bus:shutdown:207 - 事件总线已关闭
+2025-09-13 23:08:03 | INFO     | ai_stock.core.engine:shutdown:111 - 交易引擎已关闭
+2025-09-13 23:08:03 | INFO     | ai_stock.gui.main_window:closeEvent:768 - 主窗口已关闭
+2025-09-13 23:08:04 | INFO     | ai_stock.data.providers:disconnect:181 - AkShare连接已断开
+2025-09-13 23:08:04 | INFO     | ai_stock.data.providers:disconnect:327 - Yahoo Finance连接已断开
+2025-09-13 23:08:04 | INFO     | ai_stock.core.event_bus:stop_async_processing:175 - 停止异步事件处理
+2025-09-13 23:08:04 | INFO     | ai_stock.core.event_bus:shutdown:207 - 事件总线已关闭
+2025-09-13 23:08:04 | INFO     | ai_stock.core.engine:shutdown:111 - 交易引擎已关闭
+2025-09-13 23:08:04 | INFO     | ai_stock.gui.main_window:closeEvent:768 - 主窗口已关闭
+2025-09-13 23:18:43 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 23:18:43 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 23:18:44 | INFO     | ai_stock.gui.main_window:__init__:84 - 主窗口初始化完成
+2025-09-13 23:18:44 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 23:18:47 | INFO     | ai_stock.data.providers:connect:172 - AkShare连接成功
+2025-09-13 23:18:48 | INFO     | ai_stock.data.providers:connect:318 - Yahoo Finance连接成功
+2025-09-13 23:18:48 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 23:18:48 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 23:18:48 | INFO     | ai_stock.gui.main_window:async_init_engine:582 - 引擎初始化成功
+2025-09-13 23:18:50 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:79 - 从东方财富获取到 100 只股票
+2025-09-13 23:18:50 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:259 - 获取到 44 只有效股票数据
+2025-09-13 23:18:50 | ERROR    | ai_stock.gui.main_window:refresh_hot_stocks:860 - 获取热点股票失败: Unknown format code 'f' for object of type 'str'
+2025-09-13 23:19:07 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:79 - 从东方财富获取到 100 只股票
+2025-09-13 23:19:07 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:259 - 获取到 44 只有效股票数据
+2025-09-13 23:19:07 | ERROR    | ai_stock.gui.main_window:refresh_hot_stocks:860 - 获取热点股票失败: Unknown format code 'f' for object of type 'str'
+2025-09-13 23:19:26 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:79 - 从东方财富获取到 100 只股票
+2025-09-13 23:19:26 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:259 - 获取到 44 只有效股票数据
+2025-09-13 23:19:53 | INFO     | ai_stock.data.providers:disconnect:181 - AkShare连接已断开
+2025-09-13 23:19:53 | INFO     | ai_stock.data.providers:disconnect:327 - Yahoo Finance连接已断开
+2025-09-13 23:19:53 | INFO     | ai_stock.core.event_bus:stop_async_processing:175 - 停止异步事件处理
+2025-09-13 23:19:53 | INFO     | ai_stock.core.event_bus:shutdown:207 - 事件总线已关闭
+2025-09-13 23:19:53 | INFO     | ai_stock.core.engine:shutdown:111 - 交易引擎已关闭
+2025-09-13 23:19:53 | INFO     | ai_stock.gui.main_window:closeEvent:1223 - 主窗口已关闭
+2025-09-13 23:24:58 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 23:24:58 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 23:24:58 | INFO     | ai_stock.gui.main_window:__init__:84 - 主窗口初始化完成
+2025-09-13 23:24:58 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 23:24:59 | INFO     | ai_stock.data.providers:connect:172 - AkShare连接成功
+2025-09-13 23:24:59 | INFO     | ai_stock.data.providers:connect:318 - Yahoo Finance连接成功
+2025-09-13 23:24:59 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 23:24:59 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 23:24:59 | INFO     | ai_stock.gui.main_window:async_init_engine:582 - 引擎初始化成功
+2025-09-13 23:25:01 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:79 - 从东方财富获取到 100 只股票
+2025-09-13 23:25:01 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:259 - 获取到 44 只有效股票数据
+2025-09-13 23:25:01 | ERROR    | ai_stock.gui.main_window:refresh_hot_stocks:860 - 获取热点股票失败: Unknown format code 'f' for object of type 'str'
+2025-09-13 23:25:05 | INFO     | ai_stock.data.providers:disconnect:181 - AkShare连接已断开
+2025-09-13 23:25:05 | INFO     | ai_stock.data.providers:disconnect:327 - Yahoo Finance连接已断开
+2025-09-13 23:25:05 | INFO     | ai_stock.core.event_bus:stop_async_processing:175 - 停止异步事件处理
+2025-09-13 23:25:05 | INFO     | ai_stock.core.event_bus:shutdown:207 - 事件总线已关闭
+2025-09-13 23:25:05 | INFO     | ai_stock.core.engine:shutdown:111 - 交易引擎已关闭
+2025-09-13 23:25:05 | INFO     | ai_stock.gui.main_window:closeEvent:1223 - 主窗口已关闭
+2025-09-13 23:33:30 | INFO     | ai_stock.utils.logger:setup_logger:44 - 日志系统初始化完成，级别: INFO
+2025-09-13 23:33:30 | INFO     | ai_stock.core.engine:__init__:42 - 交易引擎初始化完成
+2025-09-13 23:33:31 | INFO     | ai_stock.gui.main_window:__init__:84 - 主窗口初始化完成
+2025-09-13 23:33:31 | INFO     | ai_stock.main:gui:70 - GUI界面启动成功
+2025-09-13 23:33:34 | INFO     | ai_stock.data.providers:connect:172 - AkShare连接成功
+2025-09-13 23:33:35 | INFO     | ai_stock.data.providers:connect:318 - Yahoo Finance连接成功
+2025-09-13 23:33:35 | INFO     | ai_stock.core.engine:initialize:88 - 交易引擎初始化成功
+2025-09-13 23:33:35 | INFO     | ai_stock.core.event_bus:start_async_processing:159 - 启动异步事件处理
+2025-09-13 23:33:35 | INFO     | ai_stock.gui.main_window:async_init_engine:582 - 引擎初始化成功
+2025-09-13 23:33:36 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:86 - 从东方财富获取到 100 只股票
+2025-09-13 23:33:36 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:266 - 获取到 44 只有效股票数据
+2025-09-13 23:33:46 | INFO     | ai_stock.data.hot_stocks:save_hot_stocks_to_csv:313 - 热门股票数据已保存到: data/hot_stocks_20250913_233346.csv
+2025-09-13 23:33:49 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:86 - 从东方财富获取到 100 只股票
+2025-09-13 23:33:49 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:266 - 获取到 44 只有效股票数据
+2025-09-13 23:33:50 | INFO     | ai_stock.data.hot_stocks:save_hot_stocks_to_csv:313 - 热门股票数据已保存到: data/hot_stocks_20250913_233350.csv
+2025-09-13 23:33:53 | INFO     | ai_stock.data.hot_stocks:get_eastmoney_hot_stocks:86 - 从东方财富获取到 100 只股票
+2025-09-13 23:33:53 | INFO     | ai_stock.data.hot_stocks:get_hot_stocks_combined:266 - 获取到 44 只有效股票数据
+2025-09-13 23:33:54 | INFO     | ai_stock.data.hot_stocks:save_hot_stocks_to_csv:313 - 热门股票数据已保存到: data/hot_stocks_20250913_233354.csv
+2025-09-13 23:34:13 | INFO     | ai_stock.data.providers:disconnect:181 - AkShare连接已断开
+2025-09-13 23:34:13 | INFO     | ai_stock.data.providers:disconnect:327 - Yahoo Finance连接已断开
+2025-09-13 23:34:13 | INFO     | ai_stock.core.event_bus:stop_async_processing:175 - 停止异步事件处理
+2025-09-13 23:34:13 | INFO     | ai_stock.core.event_bus:shutdown:207 - 事件总线已关闭
+2025-09-13 23:34:13 | INFO     | ai_stock.core.engine:shutdown:111 - 交易引擎已关闭
+2025-09-13 23:34:13 | INFO     | ai_stock.gui.main_window:closeEvent:1277 - 主窗口已关闭
